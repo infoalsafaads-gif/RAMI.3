@@ -14,7 +14,7 @@
   gap: 9px;
   border: 0;
   color: white;
-  background: #193e60;
+  background: #a94400;
   box-shadow: 0 8px 30px #0004;
   border-radius: 50px;
   padding: 12px 18px;
@@ -44,7 +44,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  background: #17364f;
+  background: #111111;
   color: white;
   padding: 14px;
 }
@@ -53,9 +53,9 @@
   width: 38px;
   display: grid;
   place-items: center;
-  border: 1px solid #d8bb83;
+  border: 1px solid #ff9925;
   border-radius: 50%;
-  color: #e4c894;
+  color: #ffb45b;
   font-weight: 800;
   flex: none;
 }
@@ -65,7 +65,7 @@
 }
 .chat-head small {
   font-size: 0.8125rem;
-  color: #d4e0eb;
+  color: #e4e4e4;
 }
 .chat-head button {
   margin-inline-start: auto;
@@ -101,7 +101,7 @@
   align-self: flex-start;
 }
 .chat-bubble.user {
-  background: #215f86;
+  background: #a94400;
   color: white;
   align-self: flex-end;
 }
@@ -139,7 +139,7 @@
   border-radius: 7px;
 }
 .chat-form button {
-  background: #215f86;
+  background: #a94400;
   color: white;
   border: 0;
   border-radius: 7px;
@@ -181,3 +181,5 @@ html[data-theme="dark"] .chat-foot a {
     height: min(220px, 29dvh);
   }
 }
+
+.chat-toggle,.chat-form button,.chat-bubble.user{background:#ff9c24;color:#080808}.chat-head{border-bottom:2px solid #ff9c24}.chat-avatar{background:#000 url("assets/rashfa-logo.webp") center/contain no-repeat;color:transparent;border-color:#ff9c24}.chat-toggle:hover,.chat-form button:hover{background:#ffbf69;color:#080808}
