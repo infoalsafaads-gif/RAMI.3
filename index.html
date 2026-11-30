@@ -1,25 +1,433 @@
 <!doctype html>
-<html lang="ar" dir="rtl" data-theme="dark">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><meta name="description" content="RASHA | رشا"><title>RASHA | رشا</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--bg:#101827;--panel:#162132;--ink:#f5f0e6;--muted:#acb4c1;--gold:#d7b77b;--line:#d7b77b38;--header:#101827ed;--shadow:#0003}
-[data-theme=light]{color-scheme:light;--bg:#faf7ef;--panel:#fff;--ink:#1a2535;--muted:#5d6878;--gold:#8e662b;--line:#8e662b38;--header:#faf7eff2;--shadow:#1b233012}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.9 Cairo,Arial,sans-serif;transition:background .3s,color .3s}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.wrap{width:min(1150px,90%);margin:auto}header{position:sticky;top:0;z-index:5;background:var(--header);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}nav{height:80px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;line-height:1}.brand strong{font:600 30px Cormorant Garamond,Georgia,serif;letter-spacing:4px}.brand small{display:block;color:var(--gold);letter-spacing:2px;margin-top:6px;font-size:12px}.mark{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:600 30px Cormorant Garamond,Georgia,serif}.navlinks,.controls{display:flex;align-items:center;gap:24px}.navlinks a:hover{color:var(--gold)}.controls{gap:8px}.iconbtn{background:none;border:1px solid var(--line);color:var(--ink);border-radius:50px;padding:6px 13px}.menu{display:none}.hero{min-height: min(760px, calc(100svh - 80px));display:grid;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 15% 55%,#b48f4820,transparent 55%)}.hero:before{content:"";position:absolute;inset:0;opacity:.25;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse at center,#000,transparent 75%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px;padding:80px 0;position:relative}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:36px;height:1px;background:var(--gold)}h1{font-size:clamp(43px,7vw,92px);line-height:1.2;margin:20px 0;font-weight:700}h1 em{font-style:normal;color:var(--gold)}.lead{color:var(--muted);max-width:520px;font-size:clamp(16px,2vw,20px)}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--gold);background:var(--gold);color:#101827;border-radius:4px;padding:12px 24px;font-weight:800;gap:10px;transition:transform .2s}.btn:hover{transform:translateY(-3px)}[data-theme=light] .btn{color:white}.outline{background:transparent;color:var(--gold)!important}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.art{position:relative;aspect-ratio:1;display:grid;place-items:center;isolation:isolate}.ring{position:absolute;width:87%;height:87%;border:1px solid var(--line);border-radius:50%;animation:orbit 24s linear infinite}.ring:after{content:"";position:absolute;top:50%;left:-4px;width:8px;height:8px;background:var(--gold);border-radius:50%;box-shadow:0 0 18px var(--gold)}.ring:nth-child(2){width:70%;height:70%;animation-direction:reverse;animation-duration:17s;border-style:dashed}.ring:nth-child(3){width:52%;height:52%;animation-duration:13s}.art-logo{font:600 clamp(120px,22vw,250px)/1 Cormorant Garamond,Georgia,serif;color:var(--gold);text-shadow:0 16px 55px #d7b77b22;animation:appear 1.2s both}.art-label{position:absolute;bottom:5%;font:600 16px Cormorant Garamond,Georgia,serif;letter-spacing:8px;color:var(--gold)}@keyframes orbit{to{transform:rotate(360deg)}}@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}section{padding:86px 0}h2{font-size:clamp(30px,4vw,49px);line-height:1.4;margin:12px 0 16px}.intro{max-width:720px}.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:30px;min-height:220px;box-shadow:0 12px 36px var(--shadow);transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-5px);border-color:var(--gold)}.num{font:600 36px Cormorant Garamond,Georgia,serif;color:var(--gold)}.card h3{font-size:22px;margin:12px 0}.card p{color:var(--muted);margin:0}.contact{border-top:1px solid var(--line);background:var(--panel)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}form{display:grid;gap:14px}label{display:grid;gap:6px;font-size:14px}input,textarea{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:11px 14px;width:100%}textarea{resize:vertical;min-height:120px}.notice{min-height:1.8em;color:var(--gold);font-size:14px}footer{padding:25px 0;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.reveal{animation:appear .7s both}.js .reveal:not(.visible){opacity:0;transform:translateY(15px);animation:none}.js .reveal.visible{opacity:1;transform:none;animation:appear .7s both}@media(max-width:800px){.hero-grid,.contact-grid{grid-template-columns:1fr;gap:20px}.hero-grid{padding:56px 0}.art{max-width:350px;width:80%;margin:auto}.cards{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:80px;inset-inline:0;background:var(--header);padding:20px 5%;border-bottom:1px solid var(--line)}.navlinks.open{display:grid}.menu{display:inline-block}section{padding:60px 0}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal:not(.visible){opacity:1;transform:none}}
-</style><style>.wa-float{position:fixed;bottom:24px;left:24px;z-index:9;background:#176b46;color:white;padding:12px 18px;border-radius:50px;font-weight:700;box-shadow:0 6px 24px #0003}elevenlabs-convai{z-index:10}@media(max-width:600px){.wa-float{bottom:18px;left:12px;padding:9px 12px;font-size:13px}}</style></head>
-<body><header><nav class="wrap"><a class="brand" href="#home" aria-label="RASHA"><span class="mark" aria-hidden="true">R</span><span><strong>RASHA</strong><small>رشا</small></span></a><div class="navlinks" id="navlinks"><a href="#home" data-i="home">الرئيسية</a><a href="#about" data-i="about">عن رشا</a><a href="#vision" data-i="vision">الرؤية</a><a href="#contact" data-i="contact">التواصل</a></div><div class="controls"><button class="iconbtn" id="lang" aria-label="English">EN</button><button class="iconbtn" id="theme" aria-label="تبديل المظهر">☀</button><button class="iconbtn menu" id="menu" aria-controls="navlinks" aria-expanded="false" aria-label="القائمة">☰</button></div></nav></header>
-<main><section class="hero" id="home"><div class="wrap hero-grid"><div><span class="eyebrow" data-i="tag">RASHA • رشا</span><h1><span data-i="hero1">للتفاصيل</span><br><em data-i="hero2">حكاية.</em></h1><p class="lead" data-i="lead">مساحة للأفكار الجميلة، واللمسات المميزة، والتجارب التي تترك أثراً.</p><div class="actions"><a class="btn" href="#about" data-i="discover">اكتشف المزيد</a><a class="btn outline" href="#contact" data-i="contact">التواصل</a></div></div><div class="art" aria-hidden="true"><div class="ring"></div><div class="ring"></div><div class="ring"></div><div class="art-logo">R</div><div class="art-label">R A S H A</div></div></div></section>
-<section id="about"><div class="wrap reveal intro"><span class="eyebrow" data-i="about">عن رشا</span><h2 data-i="aboutTitle">هوية تعبر عن نفسها.</h2><p class="muted" data-i="aboutText">رشا مساحة مستقلة تحمل طابعاً بسيطاً وأنيقاً، تجمع بين الوضوح والجمال والاهتمام بالتفاصيل.</p></div></section>
-<section id="vision"><div class="wrap"><div class="reveal"><span class="eyebrow" data-i="vision">الرؤية</span><h2 data-i="visionTitle">الجمال في كل تفصيل.</h2></div><div class="cards"><article class="card reveal"><span class="num">01</span><h3 data-i="c1">الأصالة</h3><p data-i="p1">طابع خاص بعيد عن التقليد، يعكس الهوية بوضوح.</p></article><article class="card reveal"><span class="num">02</span><h3 data-i="c2">الإبداع</h3><p data-i="p2">مساحة للأفكار الجديدة والتعبير بأسلوب مختلف.</p></article><article class="card reveal"><span class="num">03</span><h3 data-i="c3">الأناقة</h3><p data-i="p3">توازن بين البساطة والاهتمام بأصغر التفاصيل.</p></article></div></div></section>
-<section class="contact" id="contact"><div class="wrap contact-grid"><div class="reveal"><span class="eyebrow" data-i="contact">التواصل</span><h2 data-i="contactTitle">ابدأ بفكرة.</h2><p class="muted" data-i="contactText">جهز رسالتك وأرسلها مباشرة عبر واتساب على الرقم +962 7 8097 0696.</p></div><form id="form" class="reveal"><label><span data-i="name">الاسم</span><input id="name" autocomplete="name" required maxlength="120"></label><label><span data-i="message">رسالتك</span><textarea id="message" required maxlength="3000"></textarea></label><button class="btn" type="submit" data-i="copy">إرسال عبر واتساب</button><div id="notice" class="notice" role="status" aria-live="polite"></div></form></div></section></main>
-<footer><div class="wrap"><span>© <span id="year"></span> RASHA</span><a href="#home" data-i="top">العودة إلى الأعلى ↑</a></div></footer>
-<script>
-const ar={home:"الرئيسية",about:"عن رشا",vision:"الرؤية",contact:"التواصل",tag:"RASHA • رشا",hero1:"للتفاصيل",hero2:"حكاية.",lead:"مساحة للأفكار الجميلة، واللمسات المميزة، والتجارب التي تترك أثراً.",discover:"اكتشف المزيد",aboutTitle:"هوية تعبر عن نفسها.",aboutText:"رشا مساحة مستقلة تحمل طابعاً بسيطاً وأنيقاً، تجمع بين الوضوح والجمال والاهتمام بالتفاصيل.",visionTitle:"الجمال في كل تفصيل.",c1:"الأصالة",p1:"طابع خاص بعيد عن التقليد، يعكس الهوية بوضوح.",c2:"الإبداع",p2:"مساحة للأفكار الجديدة والتعبير بأسلوب مختلف.",c3:"الأناقة",p3:"توازن بين البساطة والاهتمام بأصغر التفاصيل.",contactTitle:"ابدأ بفكرة.",contactText:"جهز رسالتك وأرسلها مباشرة عبر واتساب على الرقم +962 7 8097 0696.",name:"الاسم",message:"رسالتك",copy:"إرسال عبر واتساب",top:"العودة إلى الأعلى ↑",copied:"تم إرسال عبر واتساب؛ لم يتم إرسالها.",failed:"تعذر النسخ. انسخ النص يدوياً.",theme:"تبديل المظهر",menu:"القائمة"};
-const en={home:"Home",about:"About Rasha",vision:"Vision",contact:"Contact",tag:"RASHA • رشا",hero1:"Every detail",hero2:"tells a story.",lead:"A space for beautiful ideas, distinctive touches and memorable experiences.",discover:"Discover more",aboutTitle:"An identity of its own.",aboutText:"Rasha is an independent space with a simple, elegant character, bringing together clarity, beauty and attention to detail.",visionTitle:"Beauty in every detail.",c1:"Authenticity",p1:"A distinctive character that expresses its identity clearly.",c2:"Creativity",p2:"Room for fresh ideas and a different way to express them.",c3:"Elegance",p3:"A balance of simplicity and attention to the smallest details.",contactTitle:"Start with an idea.",contactText:"Prepare your message and send it via WhatsApp to +962 7 8097 0696.",name:"Name",message:"Your message",copy:"Send via WhatsApp",top:"Back to top ↑",copied:"Message copied; nothing was sent.",failed:"Unable to copy. Please copy the text manually.",theme:"Toggle theme",menu:"Menu"};
-const $=id=>document.getElementById(id);let lang="ar",theme="dark";try{lang=localStorage.getItem("rasha-lang")==="en"?"en":"ar";theme=localStorage.getItem("rasha-theme")==="light"?"light":"dark"}catch(e){}
-function save(k,v){try{localStorage.setItem(k,v)}catch(e){}}
-function apply(){const d=lang==="ar"?ar:en;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.documentElement.dataset.theme=theme;document.querySelectorAll("[data-i]").forEach(e=>e.textContent=d[e.dataset.i]);$("lang").textContent=lang==="ar"?"EN":"ع";$("lang").setAttribute("aria-label",lang==="ar"?"English":"العربية");$("theme").textContent=theme==="dark"?"☀":"☾";$("theme").setAttribute("aria-label",d.theme);$("menu").setAttribute("aria-label",d.menu);$("notice").textContent=""}
-$("lang").onclick=()=>{lang=lang==="ar"?"en":"ar";save("rasha-lang",lang);apply()};$("theme").onclick=()=>{theme=theme==="dark"?"light":"dark";save("rasha-theme",theme);apply()};$("menu").onclick=()=>{$("menu").setAttribute("aria-expanded",String($("navlinks").classList.toggle("open")))};document.querySelectorAll("#navlinks a").forEach(a=>a.onclick=()=>{$("navlinks").classList.remove("open");$("menu").setAttribute("aria-expanded","false")});
-$("form").onsubmit=async e=>{e.preventDefault();const d=lang==="ar"?ar:en;const text=d.name+": "+$("name").value+"\n"+d.message+": "+$("message").value;window.location.href="https://wa.me/962780970696?text="+encodeURIComponent(text);};$("year").textContent=new Date().getFullYear();apply();
-if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.body.classList.add("js");const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");ob.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll(".reveal").forEach(e=>ob.observe(e))}
-</script><a class="wa-float" href="https://wa.me/962780970696" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WhatsApp</a><elevenlabs-convai agent-id="agent_3701m8pzd0xnesjrjvbvpk2bthv4"></elevenlabs-convai><script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script></body></html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>رشا للدعاية والإعلان | RASHA</title>
+    <meta name="description" content="رشا للدعاية والإعلان: تصميم جرافيكي، إنتاج فيديو، تصوير، صناعة محتوى وتسويق رقمي؛ حلول إبداعية متكاملة لعلامتك التجارية." />
+    <meta name="theme-color" content="#0b1828" />
+    <link rel="canonical" href="https://infoalsafaads-gif.github.io/RAMI.3/" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/rasha-mark.svg" />
+    <link rel="stylesheet" href="styles.css?v=20261130rasha2" />
+    <link rel="stylesheet" href="corporate.css?v=20261130rasha2" />
+    <script defer src="app.js?v=20261130rasha2"></script>
+    <script defer src="agent-chat.js?v=20261130rasha2"></script>
+    <script defer src="corporate.js?v=20261130rasha2"></script>
+    <script defer src="request.js?v=20261130rasha2"></script>
+  </head>
+  <body>
+    <dialog id="welcome" class="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-content" dir="ltr" lang="en">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <h2 id="welcome-title">Welcome</h2>
+        <p>RASHA</p>
+      </div>
+      <button id="skipWelcome" type="button" data-i="skipWelcome" autofocus>تخطّي الترحيب</button>
+    </dialog>
+
+    <a class="skip-link" href="#content" data-i="skipContent"
+      >انتقل إلى المحتوى</a
+    >
+
+    <header id="hd">
+      <div class="topbar">
+        <div>
+          <span data-i="topline"
+            >رشا للدعاية والإعلان والإنتاج الإعلامي</span
+          >
+          <div class="toplinks">
+            <a dir="ltr" href="tel:+962780970696">+962 7 8097 0696</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="hb">
+        <a class="brand" href="#home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brandtype">
+            <strong data-i="brand">رشا</strong>
+            <small>RASHA ADVERTISING &amp; MEDIA</small>
+          </span>
+        </a>
+        <nav id="navigation">
+          <a href="#home" data-i="n0">الرئيسية</a
+          ><a href="#about" data-i="n1">من نحن</a
+          ><a href="#services" data-i="n2">خدماتنا</a
+          ><a href="#request" data-i="n3">طلب خدمة</a
+          ><a href="#business" data-i="n4">مجالات الإنتاج</a
+          ><a href="#why" data-i="n5">لماذا رشا</a
+          ><a href="#contact" data-i="n6">تواصل معنا</a>
+        </nav>
+        <a class="nav-cta" href="#request" data-i="quote">اطلب خدمة</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button data-l="ar">عربي</button><button data-l="en">EN</button
+          ><button data-l="zh">中文</button>
+        </div>
+        <button
+          id="themeToggle"
+          class="theme-toggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="الوضع الليلي"
+        >
+          ☾</button
+        ><button
+          id="menu"
+          type="button"
+          aria-controls="navigation"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="port-photo" aria-hidden="true"></div>
+        <div class="hero-alt" aria-hidden="true"></div>
+        <div class="hc">
+          <span class="k" data-i="kick">إبداع · تصميم · إنتاج إعلامي</span>
+          <h1 id="hero-title" data-i="h1">نصنع الإعلان بصورة مختلفة</h1>
+          <p data-i="hsub">رشا للدعاية والإعلان: تصميم جرافيكي، إنتاج فيديو، تصوير، صناعة محتوى وتسويق رقمي؛ حلول إبداعية متكاملة لعلامتك التجارية.</p>
+          <div class="hero-actions">
+            <a
+              class="btn p"
+              id="slideAction"
+              href="#services"
+              data-i="exploreServices"
+              >استكشف خدماتنا</a
+            ><a class="btn g" href="#request" data-i="quote">اطلب خدمة</a>
+          </div>
+          <span class="photo-note" data-i="photoNote">صورة توضيحية من الإنترنت</span>
+        </div>
+        <div class="hero-index">
+          <div class="slide-number" dir="ltr">
+            <b id="slideNum">01</b> <span>/ 03</span>
+          </div>
+          <div class="slide-controls" dir="ltr">
+            <button id="prevSlide" type="button" aria-label="Previous slide">
+              ←</button
+            ><button
+              type="button"
+              data-slide="0"
+              aria-label="Slide 1"
+              aria-pressed="true"
+            ></button
+            ><button
+              type="button"
+              data-slide="1"
+              aria-label="Slide 2"
+              aria-pressed="false"
+            ></button
+            ><button
+              type="button"
+              data-slide="2"
+              aria-label="Slide 3"
+              aria-pressed="false"
+            ></button
+            ><button id="nextSlide" type="button" aria-label="Next slide">
+              →</button
+            ><button id="pauseSlide" type="button" aria-label="Pause slideshow">
+              Ⅱ
+            </button>
+          </div>
+        </div>
+      </section>
+      <div class="quicklinks">
+        <div class="in">
+          <a href="#design"><strong data-i="v1t">التصميم الجرافيكي والإعلاني</strong></a>
+          <a href="#video"
+            ><strong data-i="v2t">إنتاج الفيديو والمونتاج</strong></a
+          >
+          <a href="#photography"><strong data-i="v3t">التصوير الفوتوغرافي والتجاري</strong></a>
+          <a href="#marketing"><strong data-i="v4t">التسويق الرقمي وصناعة المحتوى</strong></a>
+        </div>
+      </div>
+      <section id="about">
+        <div class="in about">
+          <div class="about-copy">
+            <span class="eyebrow" data-i="n1">من نحن</span>
+            <h2 data-i="aT">رشا للدعاية والإعلان</h2>
+            <p class="lead" data-i="aP">نحوّل أفكار العلامات التجارية إلى رسائل بصرية مؤثرة. نجمع بين التصميم والإنتاج الإعلامي والتصوير والتسويق الرقمي، من فهم احتياجات المشروع حتى التنفيذ والتسليم وفق الاتفاق.</p>
+            <div class="stats">
+              <div><b>4</b><span data-i="s1">مجالات رئيسية</span></div>
+              <div><b>3</b><span data-i="s2">لغات للموقع</span></div>
+            </div>
+          </div>
+          <figure class="aboutvisual">
+            <img
+              class="tradephoto"
+              alt=""
+              src="https://images.pexels.com/photos/24017763/pexels-photo-24017763.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
+              width="1280"
+              height="854"
+              loading="lazy"
+            />
+            <figcaption class="photo-note" data-i="photoNote">صورة توضيحية من الإنترنت</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="services" class="svc">
+        <div class="in">
+          <div class="section-head">
+            <h2 data-i="sT">خدماتنا</h2>
+            <p data-i="serviceIntro">حلول إبداعية من التصميم إلى الإنتاج الإعلامي والتسويق الرقمي.</p>
+            <p class="photo-note" data-i="photosNote">صور توضيحية لا تمثل أعمال رشا</p>
+          </div>
+          <div class="sl">
+            <article class="sv" id="design">
+              <img
+                class="service-photo"
+                src="https://images.pexels.com/photos/3521937/pexels-photo-3521937.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900"
+                alt=""
+                width="900"
+                height="506"
+                loading="lazy"
+              />
+              <div class="service-copy">
+                <h3 data-i="v1t">التصميم الجرافيكي والإعلاني</h3>
+                <p data-i="v1p">تصميم الهويات والإعلانات والبوسترات والمنشورات بمحتوى بصري متناسق.</p>
+                <a class="text-link" href="#request" data-i="quote">اطلب خدمة</a>
+              </div>
+            </article>
+            <article class="sv" id="video">
+              <img
+                class="service-photo"
+                src="https://images.pexels.com/photos/4793154/pexels-photo-4793154.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=960"
+                alt=""
+                width="960"
+                height="628"
+                loading="lazy"
+              />
+              <div class="service-copy">
+                <h3 data-i="v2t">إنتاج الفيديو والمونتاج</h3>
+                <p data-i="v2p">إنتاج الفيديوهات الإعلانية وتحريرها وتجهيز الريلز والمحتوى المرئي.</p>
+                <a class="text-link" href="#request" data-i="quote">اطلب خدمة</a>
+              </div>
+            </article>
+            <article class="sv" id="photography">
+              <img
+                class="service-photo"
+                src="https://images.pexels.com/photos/2388569/pexels-photo-2388569.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900"
+                alt=""
+                width="1400"
+                height="1400"
+                loading="lazy"
+              />
+              <div class="service-copy">
+                <h3 data-i="v3t">التصوير الفوتوغرافي والتجاري</h3>
+                <p data-i="v3p">تصوير المنتجات والمشاهد التجارية وإبراز التفاصيل عبر تكوين وإضاءة مدروسين.</p>
+                <a
+                  class="text-link"
+                  href="services.html#service-list"
+                  data-i="viewProducts"
+                  >تفاصيل الخدمات</a
+                >
+              </div>
+            </article>
+            <article class="sv" id="marketing">
+              <img
+                class="service-photo"
+                src="https://images.pexels.com/photos/19761838/pexels-photo-19761838.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000"
+                alt=""
+                width="1600"
+                height="1067"
+                loading="lazy"
+              />
+              <div class="service-copy">
+                <h3 data-i="v4t">التسويق الرقمي وصناعة المحتوى</h3>
+                <p data-i="v4p">إدارة صفحات التواصل الاجتماعي وتخطيط الحملات وتصميم المحتوى الإعلاني.</p>
+                <a class="text-link" href="#business" data-i="viewBranches"
+                  >تعرّف على المجالات</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="routeband" aria-labelledby="route-title">
+        <div class="in">
+          <div>
+            <h2 id="route-title" data-i="routeTitle">من الفكرة إلى التنفيذ</h2>
+            <p data-i="routeText">نستمع إلى احتياجاتك ونحدد الاتجاه الإبداعي، ثم نطوّر المحتوى ونراجعه ونسلّمه وفق الاتفاق.</p>
+            <a class="btn g" href="#request" data-i="quote">اطلب خدمة</a>
+          </div>
+          <div class="routegraphic" dir="ltr">
+            <span class="routepoint"
+              ><i></i><span data-i="china">الفكرة</span></span
+            >
+            <div class="routepath"><span aria-hidden="true">✦</span></div>
+            <span class="routepoint"
+              ><i></i><span data-i="palestine">التنفيذ</span></span
+            >
+          </div>
+        </div>
+      </section>
+      <section id="request" class="request-section"><div class="in"><div class="section-head"><h2 data-i="requestTitle">اطلب خدماتك</h2><p class="lead" data-i="requestIntro">اختر خدمة واحدة أو أكثر وأضف معلومات مشروعك. سنجهّز رسالة مرتبة لتراجعها وترسلها عبر واتساب.</p></div><form id="serviceRequest" class="service-request"><fieldset><legend data-i="formServices">اختر الخدمات المطلوبة</legend><div class="request-choices"><label class="request-choice"><input type="checkbox" name="services" value="d1"><span data-i="d1">تصميم جرافيكي</span></label><label class="request-choice"><input type="checkbox" name="services" value="d2"><span data-i="d2">تصميم إعلان أو بوستر</span></label><label class="request-choice"><input type="checkbox" name="services" value="d3"><span data-i="d3">تصميم منشورات سوشيال ميديا</span></label><label class="request-choice"><input type="checkbox" name="services" value="d4"><span data-i="d4">فيديو إعلاني</span></label><label class="request-choice"><input type="checkbox" name="services" value="d5"><span data-i="d5">مونتاج وتحرير فيديو</span></label><label class="request-choice"><input type="checkbox" name="services" value="d6"><span data-i="d6">تصوير فوتوغرافي</span></label><label class="request-choice"><input type="checkbox" name="services" value="d7"><span data-i="d7">تصوير منتجات وتصوير تجاري</span></label><label class="request-choice"><input type="checkbox" name="services" value="d8"><span data-i="d8">إدارة صفحات التواصل</span></label><label class="request-choice"><input type="checkbox" name="services" value="d9"><span data-i="d9">حملة تسويق رقمي</span></label><label class="request-choice"><input type="checkbox" name="services" value="d10"><span data-i="d10">صناعة محتوى إعلاني</span></label></div><p id="requestError" role="alert" hidden data-i="formError">اختر خدمة واحدة على الأقل.</p></fieldset><div class="request-grid"><label><span data-i="formName">الاسم الكامل</span><input name="name" autocomplete="name" required maxlength="100"></label><label><span data-i="formPhone">رقم التواصل</span><input name="phone" type="tel" autocomplete="tel" required maxlength="40"></label><label><span data-i="formCompany">اسم الشركة أو المشروع (اختياري)</span><input name="company" autocomplete="organization" maxlength="120"></label><label><span data-i="formEmail">البريد الإلكتروني (اختياري)</span><input name="email" type="email" autocomplete="email" maxlength="150"></label><label class="wide"><span data-i="formDeadline">الموعد المطلوب (اختياري)</span><input name="deadline" type="date"></label><label class="wide"><span data-i="formDetails">تفاصيل المشروع والأهداف</span><textarea name="details" required rows="5" maxlength="2000"></textarea></label></div><p class="photo-note" data-i="formPrivacy">لن يُرسل الطلب تلقائياً. ستفتح رسالة جاهزة في واتساب لتراجعها وترسلها بنفسك. لا نخزن بيانات النموذج على الخادم.</p><button type="submit" class="btn p" data-i="formSend">إرسال الطلب عبر واتساب</button><details id="requestPreview" hidden><summary data-i="formPreview">معاينة الطلب</summary><pre id="requestMessage" dir="auto"></pre></details></form></div></section>
+
+      <section id="business" class="biz">
+        <div class="in">
+          <h2 data-i="bT">مجالات الإنتاج الإبداعي</h2>
+          <p class="lead" data-i="bP">نتكامل في التصميم والإنتاج الإعلامي والتواصل الرقمي لتلبية احتياجات العلامات التجارية.</p>
+          <div class="br">
+            <article class="branch">
+              <div class="branch-photo branch-photo-first">
+                <img
+                  src="https://images.pexels.com/photos/37860292/pexels-photo-37860292.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
+                  width="900"
+                  height="1272"
+                  loading="lazy"
+                  alt="معدات تصوير وإنتاج إعلامي"
+                  data-i-alt="branchOneAlt"
+                />
+              </div>
+              <div class="branch-copy">
+                <small data-i="b1">مجال الإنتاج الأول</small>
+                <h3 data-i="rT">التصميم والإنتاج المرئي</h3>
+                <p data-i="b1p">التصميم الجرافيكي والتصوير التجاري وإنتاج الفيديو والمونتاج.</p>
+              </div>
+            </article>
+            <article class="branch">
+              <div class="branch-photo branch-photo-second">
+                <img
+                  src="https://images.pexels.com/photos/26578948/pexels-photo-26578948.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
+                  width="900"
+                  height="1272"
+                  loading="lazy"
+                  alt="محطة عمل إبداعية"
+                  data-i-alt="branchTwoAlt"
+                />
+              </div>
+              <div class="branch-copy">
+                <small data-i="b2">مجال الإنتاج الثاني</small>
+                <h3 data-i="ramiTwo">الإعلام والتسويق الرقمي</h3>
+                <p data-i="b2p">صناعة المحتوى وإدارة الصفحات والتسويق والحملات الرقمية.</p>
+              </div>
+            </article>
+          </div>
+          <p class="mg" data-i="mgr">من الفكرة إلى رسالة بصرية متكاملة</p>
+        </div>
+      </section>
+
+      <section id="why">
+        <div class="in">
+          <h2 data-i="wT">لماذا رشا</h2>
+          <div class="wy">
+            <div>
+              <h3 data-i="w1t">رؤية إبداعية واضحة</h3>
+              <p data-i="w1p">نبدأ بتحديد الهدف والجمهور قبل اختيار الأسلوب البصري.</p>
+            </div>
+            <div>
+              <h3 data-i="w2t">تكامل الخدمات</h3>
+              <p data-i="w2p">نربط التصميم والتصوير والفيديو والمحتوى ضمن اتجاه إبداعي واحد.</p>
+            </div>
+            <div>
+              <h3 data-i="w3t">اهتمام بالتفاصيل</h3>
+              <p data-i="w3p">نراعي جودة التنفيذ والتناسق البصري وفق احتياجات المشروع.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="ct">
+        <div class="in">
+          <h2 data-i="cT">تواصل معنا</h2>
+          <p class="lead" data-i="cP">لطلب خدمة أو مناقشة فكرة مشروعك تواصل معنا مباشرة عبر الهاتف أو واتساب.</p>
+          <div class="cb"><a href="tel:+962780970696"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><span data-i="ph">اتصل بنا</span><small><bdi>+962 7 8097 0696</bdi></small></span></a><a href="https://wa.me/962780970696" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-8.5 8L4 21l1.8-5A8 8 0 1 1 20 11.5Z"/><path d="M9 8l2 3-1 1 3 2 1-1 3 2"/></svg><span><span data-i="fb1">واتساب</span><small><bdi>+962 7 8097 0696</bdi></small></span></a></div></div></section>
+    </main>
+    <footer>
+      <div class="in footgrid">
+        <div>
+          <strong class="footbrand"
+            ><span class="brand-mark" aria-hidden="true"></span>RASHA</strong
+          >
+          <p data-i="hsub">رشا للدعاية والإعلان: تصميم جرافيكي، إنتاج فيديو، تصوير، صناعة محتوى وتسويق رقمي؛ حلول إبداعية متكاملة لعلامتك التجارية.</p>
+        </div>
+        <div>
+          <strong data-i="n2">خدماتنا</strong
+          ><a href="#services" data-i="v1t">التصميم الجرافيكي والإعلاني</a
+          ><a href="#services" data-i="v2t">إنتاج الفيديو والمونتاج</a
+          ><a href="#business" data-i="v4t">التسويق الرقمي وصناعة المحتوى</a>
+        </div>
+        <div>
+          <strong data-i="n3">طلب خدمة</strong><a href="#request" data-i="quote">اطلب خدمة</a><a href="services.html" data-i="viewProducts">تفاصيل الخدمات</a><a href="#business" data-i="n4">مجالات الإنتاج</a></div>
+        <div>
+          <strong data-i="n6">تواصل معنا</strong
+          ><a dir="ltr" href="tel:+962780970696">+962 7 8097 0696</a
+          ><a href="#home" data-i="n0">الرئيسية</a>
+        </div>
+      </div>
+      <div class="in footbottom">
+        <span data-i="foot">© 2026 RASHA. جميع الحقوق محفوظة.</span
+        ><a href="#home" data-i="backTop">العودة للأعلى</a>
+      </div>
+    </footer>
+    
+    <div class="jg-chat">
+      <button
+        id="chatToggle"
+        class="chat-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="chatPanel"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path
+            d="M20 11.5a8 8 0 0 1-8.5 8L4 21l1.8-5A8 8 0 1 1 20 11.5Z"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M8 11h.01M12 11h.01M16 11h.01"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linecap="round"
+          /></svg
+        ><span data-x="assistant">المساعد الذكي</span>
+      </button>
+      <div id="chatPanel" class="chat-panel" aria-label="المساعد الذكي" hidden>
+        <div class="chat-head">
+          <div class="chat-avatar">AS</div>
+          <div>
+            <strong data-x="assistant">المساعد الذكي</strong
+            ><small id="chatStatus" role="status">عربي · English · 中文</small>
+          </div>
+          <button type="button" id="chatClose" aria-label="Close chat">
+            ×
+          </button>
+        </div>
+        <div
+          class="chat-messages"
+          id="chatMessages"
+          role="log"
+          aria-live="polite"
+        ></div>
+        <div class="chat-suggestions" id="chatSuggestions"></div>
+        <form id="chatForm" class="chat-form">
+          <input
+            type="text"
+            id="chatInput"
+            dir="auto"
+            maxlength="1200"
+            autocomplete="off"
+            aria-label="Ask a question"
+            placeholder="اكتب سؤالك..."
+          /><button type="submit" aria-label="Send">↑</button>
+        </form>
+        <p class="chat-privacy" data-i="chatPrivacy">المحادثة تستخدم ElevenLabs. لا تشارك معلومات حساسة.</p><div class="chat-foot"><a href="#request" data-x="request">طلب خدمة</a><span>·</span><a href="https://wa.me/962780970696" target="_blank" rel="noopener" data-x="whatsapp">واتساب</a><span>·</span><a href="tel:+962780970696" data-x="call">اتصل بنا</a></div>
+      </div>
+    </div>
+  </body>
+</html>
