@@ -46,7 +46,7 @@ var T = {
     "em": "البريد الإلكتروني",
     "fb1": "واتساب",
     "fb2": "فيسبوك",
-    "foot": "© 2026 RASHA. جميع الحقوق محفوظة.",
+    "foot": "© 2026 RASHFA GROUP. جميع الحقوق محفوظة.",
     "skipWelcome": "تخطّي الترحيب",
     "topline": "رشا للدعاية والإعلان والإنتاج الإعلامي",
     "quote": "اطلب خدمة",
@@ -96,18 +96,18 @@ var T = {
     "chatPrivacy": "المحادثة تستخدم ElevenLabs. لا تشارك معلومات حساسة."
   },
   "en": {
-    "brand": "RASHA",
+    "brand": "RASHFA GROUP",
     "n0": "Home",
     "n1": "About",
     "n2": "Services",
     "n3": "Request a service",
     "n4": "Production disciplines",
-    "n5": "Why RASHA",
+    "n5": "Why RASHFA GROUP",
     "n6": "Contact",
     "kick": "Creativity · Design · Media production",
     "h1": "Advertising with a different perspective",
-    "hsub": "RASHA Advertising & Media: graphic design, video production, photography, content creation and digital marketing; integrated creative solutions for your brand.",
-    "aT": "RASHA Advertising & Media",
+    "hsub": "RASHFA GROUP Advertising & Media: graphic design, video production, photography, content creation and digital marketing; integrated creative solutions for your brand.",
+    "aT": "RASHFA GROUP Advertising & Media",
     "aP": "We turn brand ideas into visual communication. We combine design, media production, photography and digital marketing, from understanding the brief to delivery as agreed.",
     "s1": "Core disciplines",
     "s2": "Website languages",
@@ -129,7 +129,7 @@ var T = {
     "b2": "Production discipline two",
     "b2p": "Content creation, social management, digital marketing and campaigns.",
     "mgr": "From idea to integrated visual communication",
-    "wT": "Why RASHA",
+    "wT": "Why RASHFA GROUP",
     "w1t": "Clear creative direction",
     "w1p": "We define objectives and audiences before choosing a visual direction.",
     "w2t": "Integrated services",
@@ -142,9 +142,9 @@ var T = {
     "em": "Email",
     "fb1": "WhatsApp",
     "fb2": "Facebook",
-    "foot": "© 2026 RASHA. All rights reserved.",
+    "foot": "© 2026 RASHFA GROUP. All rights reserved.",
     "skipWelcome": "Skip welcome",
-    "topline": "RASHA Advertising & Media Production",
+    "topline": "RASHFA GROUP Advertising & Media Production",
     "quote": "Request a service",
     "serviceIntro": "Creative solutions from design to media production and digital marketing.",
     "routeTitle": "From idea to execution",
@@ -153,7 +153,7 @@ var T = {
     "dayMode": "Light mode",
     "nightMode": "Dark mode",
     "photoNote": "Illustrative stock photo",
-    "photosNote": "Illustrative images, not RASHA client work",
+    "photosNote": "Illustrative images, not RASHFA GROUP client work",
     "branchOneAlt": "Photography and production equipment",
     "branchTwoAlt": "Creative workstation",
     "skipContent": "Skip to content",
@@ -186,24 +186,24 @@ var T = {
     "d8": "Social media management",
     "d9": "Digital marketing campaign",
     "d10": "Advertising content creation",
-    "detailTitle": "RASHA services in detail",
+    "detailTitle": "RASHFA GROUP services in detail",
     "detailIntro": "Integrated brand solutions from concept to production and publication.",
     "detailCta": "Request this service",
     "chatPrivacy": "Chat uses ElevenLabs. Do not share sensitive information."
   },
   "zh": {
-    "brand": "RASHA",
+    "brand": "RASHFA GROUP",
     "n0": "首页",
     "n1": "关于我们",
     "n2": "服务",
     "n3": "服务申请",
     "n4": "制作领域",
-    "n5": "为何选择 RASHA",
+    "n5": "为何选择 RASHFA GROUP",
     "n6": "联系我们",
     "kick": "创意 · 设计 · 媒体制作",
     "h1": "以不同视角制作广告",
-    "hsub": "RASHA 广告与媒体：平面设计、视频制作、摄影、内容创作与数字营销，为品牌提供综合创意方案。",
-    "aT": "RASHA 广告与媒体",
+    "hsub": "RASHFA GROUP 广告与媒体：平面设计、视频制作、摄影、内容创作与数字营销，为品牌提供综合创意方案。",
+    "aT": "RASHFA GROUP 广告与媒体",
     "aP": "我们将品牌创意转化为视觉传播，结合设计、媒体制作、摄影与数字营销，从了解需求到按约定交付。",
     "s1": "核心领域",
     "s2": "网站语言",
@@ -225,7 +225,7 @@ var T = {
     "b2": "制作领域二",
     "b2p": "内容创作、社交媒体管理、数字营销与活动。",
     "mgr": "从构思到统一视觉传播",
-    "wT": "为何选择 RASHA",
+    "wT": "为何选择 RASHFA GROUP",
     "w1t": "明确创意方向",
     "w1p": "先确定目标和受众，再选择视觉风格。",
     "w2t": "综合服务",
@@ -238,9 +238,9 @@ var T = {
     "em": "电子邮件",
     "fb1": "WhatsApp",
     "fb2": "Facebook",
-    "foot": "© 2026 RASHA。保留所有权利。",
+    "foot": "© 2026 RASHFA GROUP。保留所有权利。",
     "skipWelcome": "跳过欢迎画面",
-    "topline": "RASHA 广告与媒体制作",
+    "topline": "RASHFA GROUP 广告与媒体制作",
     "quote": "申请服务",
     "serviceIntro": "从设计到媒体制作与数字营销的创意方案。",
     "routeTitle": "从构思到执行",
@@ -249,7 +249,7 @@ var T = {
     "dayMode": "浅色模式",
     "nightMode": "深色模式",
     "photoNote": "示意图库照片",
-    "photosNote": "示意图片并非 RASHA 客户作品",
+    "photosNote": "示意图片并非 RASHFA GROUP 客户作品",
     "branchOneAlt": "摄影与制作设备",
     "branchTwoAlt": "创意工作台",
     "skipContent": "跳至内容",
@@ -282,7 +282,7 @@ var T = {
     "d8": "社交媒体管理",
     "d9": "数字营销活动",
     "d10": "广告内容创作",
-    "detailTitle": "RASHA 服务详情",
+    "detailTitle": "RASHFA GROUP 服务详情",
     "detailIntro": "从构思到制作和发布的综合品牌解决方案。",
     "detailCta": "立即申请服务",
     "chatPrivacy": "聊天使用 ElevenLabs。请勿分享敏感信息。"
@@ -308,13 +308,13 @@ var T = {
     themeButton.setAttribute("aria-label", themeButton.title);
     themeButton.setAttribute("aria-pressed", String(dark));
     try {
-      localStorage.setItem("rasha-theme", theme);
+      localStorage.setItem("rashfa-theme", theme);
     } catch {}
   }
 
-  let savedTheme = "light";
+  let savedTheme = "dark";
   try {
-    if (localStorage.getItem("rasha-theme") === "dark") savedTheme = "dark";
+    if (localStorage.getItem("rashfa-theme") === "light") savedTheme = "light";
   } catch {}
   themeButton.addEventListener("click", () => {
     setTheme(root.dataset.theme === "dark" ? "light" : "dark");
